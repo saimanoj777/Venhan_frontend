@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    { "id": "1", "type": "default", "label": "Start", "position": { "x": 50, "y": 50 }, "data": { "description": "Entry node" } },
+    { "id": "2", "type": "default", "label": "Process A", "position": { "x": 300, "y": 50 }, "data": { "description": "First process" } },
+    { "id": "3", "type": "default", "label": "Decision", "position": { "x": 300, "y": 200 }, "data": { "description": "A decision node" } }
+  ],
+  "edges": [
+    { "id": "e1-2", "source": "1", "target": "2", "label": "to A" },
+    { "id": "e2-3", "source": "2", "target": "3", "label": "to Decision" }
+  ]
+}
